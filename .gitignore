@@ -1,5 +1,9 @@
-node_modules/
-.expo/
-dist/
-android/
-ios/
+
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub/
+build/
+coverage/
+.idea/
+*.iml
