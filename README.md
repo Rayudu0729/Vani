@@ -4,14 +4,14 @@ Vani is an Expo phone dialer for Android and iOS. It includes a keypad, searchab
 
 ## Develop
 
-Install Node.js 20.19 or later and run:
+Install Node.js 22.13+ (22.x) or 24.3+ (24.x recommended) and run:
 
 ```sh
 npm ci
 npm start
 ```
 
-Open the project on a physical Android or iOS device with a compatible Expo Go client or an Expo development build. For local native builds, run `npx expo run:android` with the Android SDK or `npx expo run:ios` on macOS with Xcode.
+Open the project on a physical Android or iOS device with an Expo Go client for SDK 58 or an Expo development build. For local native builds, run `npx expo run:android` with the Android SDK or `npx expo run:ios` on macOS with Xcode.
 
 Select **Contacts** and grant read access to use contacts. Select a number, then tap **Call**. Follow the confirmation or call controls shown by the operating system. Use a physical phone with calling service to verify the complete flow.
 
